@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shop Lush Cosmetics products – bath bombs, skincare, haircare, and body care. All handmade, cruelty-free, and ethically sourced.">
+    <title>Products | Lush Cosmetics – Fresh Handmade Beauty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="announcement-bar"><p>🌿 Free shipping on orders over £45 | 100% Cruelty-Free & Vegan 🌿</p></div>
+    <header class="header" id="header">
+        <nav class="nav-container">
+            <div class="logo"><a href="index.html"><span class="logo-text">LUSH</span><span class="logo-sub">Fresh Handmade Cosmetics</span></a></div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button class="icon-btn" aria-label="Search">🔍</button>
+                <button class="icon-btn" aria-label="Cart">🛒 <span class="cart-count">0</span></button>
+                <button class="hamburger" id="hamburger-btn" aria-label="Menu"><span></span><span></span><span></span></button>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>Our Products</h1>
+            <p>Handmade with love, ethically sourced, and always cruelty-free</p>
+        </div>
+    </section>
+
+    <section class="products-section">
+        <div class="container">
+            <div class="products-filter">
+                <button class="filter-btn active" data-filter="all">All Products</button>
+                <button class="filter-btn" data-filter="bath">Bath Bombs</button>
+                <button class="filter-btn" data-filter="skincare">Skincare</button>
+                <button class="filter-btn" data-filter="haircare">Hair Care</button>
+                <button class="filter-btn" data-filter="body">Body Care</button>
+            </div>
+            <div class="product-grid">
+                <div class="product-card" data-category="bath">
+                    <div class="product-image" style="background: url('https://images.unsplash.com/photo-1607006344380-b6775a0824a7?w=500&q=80') center/cover no-repeat;"><span class="product-badge">Best Seller</span><div class="product-overlay"><button class="btn-quick">Quick View</button></div></div>
+                    <div class="product-info"><span class="product-category">Bath Bomb</span><h3>Sakura Blossom</h3><p class="product-desc">Cherry blossom & jasmine fizzing bath bomb</p><div class="product-price"><span class="price">£7.95</span><button class="add-to-cart">Add to Cart</button></div></div>
+                </div>
+                <div class="product-card" data-category="skincare">
+                    <div class="product-image" style="background: url('https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500&q=80') center/cover no-repeat;"><span class="product-badge">New</span><div class="product-overlay"><button class="btn-quick">Quick View</button></div></div>
+                    <div class="product-info"><span class="product-category">Skincare</span><h3>Ocean Salt Scrub</h3><p class="product-desc">Sea salt, lime & coconut face and body scrub</p><div class="product-price"><span class="price">£12.50</span><button class="add-to-cart">Add to Cart</button></div></div>
+                </div>
+                <div class="product-card" data-category="haircare">
+                    <div class="product-image" style="background: url('https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?w=500&q=80') center/cover no-repeat;"><div class="product-overlay"><button class="btn-quick">Quick View</button></div></div>
+                    <div class="product-info"><span class="product-category">Hair Care</span><h3>Honey I Washed My Hair</h3><p class="product-desc">Honey & sweet wild orange shampoo bar</p><div class="product-price"><span class="price">£9.50</span><button class="add-to-cart">Add to Cart</button></div></div>
+                </div>
+                <div class="product-card" data-category="body">
+                    <div class="product-image" style="background: url('https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=500&q=80') center/cover no-repeat;"><span class="product-badge">Limited</span><div class="product-overlay"><button class="btn-quick">Quick View</button></div></div>
+                    <div class="product-info"><span class="product-category">Body Care</span><h3>Sleepy Body Lotion</h3><p class="product-desc">Lavender & tonka relaxing body lotion</p><div class="product-price"><span class="price">£16.95</span><button class="add-to-cart">Add to Cart</button></div></div>
+                </div>
+                <div class="product-card" data-category="bath">
+                    <div class="product-image" style="background: url('https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=500&q=80') center/cover no-repeat;"><div class="product-overlay"><button class="btn-quick">Quick View</button></div></div>
+                    <div class="product-info"><span class="product-category">Bath Bomb</span><h3>Intergalactic</h3><p class="product-desc">Peppermint & popping candy cosmic bath bomb</p><div class="product-price"><span class="price">£6.95</span><button class="add-to-cart">Add to Cart</button></div></div>
+                </div>
+                <div class="product-card" data-category="skincare">
+                    <div class="product-image" style="background: url('https://images.unsplash.com/photo-1556228720-195a672e8a03?w=500&q=80') center/cover no-repeat;"><div class="product-overlay"><button class="btn-quick">Quick View</button></div></div>
+                    <div class="product-info"><span class="product-category">Skincare</span><h3>Mask of Magnaminty</h3><p class="product-desc">Peppermint, honey & kaolin self-preserving face mask</p><div class="product-price"><span class="price">£10.95</span><button class="add-to-cart">Add to Cart</button></div></div>
+                </div>
+                <div class="product-card" data-category="haircare">
+                    <div class="product-image" style="background: url('https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?w=500&q=80') center/cover no-repeat;"><span class="product-badge">Popular</span><div class="product-overlay"><button class="btn-quick">Quick View</button></div></div>
+                    <div class="product-info"><span class="product-category">Hair Care</span><h3>Jumping Juniper</h3><p class="product-desc">Juniper berry, rosemary & lavender shampoo bar</p><div class="product-price"><span class="price">£8.50</span><button class="add-to-cart">Add to Cart</button></div></div>
+                </div>
+                <div class="product-card" data-category="body">
+                    <div class="product-image" style="background: url('https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=500&q=80') center/cover no-repeat;"><div class="product-overlay"><button class="btn-quick">Quick View</button></div></div>
+                    <div class="product-info"><span class="product-category">Body Care</span><h3>Ro's Argan Body Conditioner</h3><p class="product-desc">Rose, argan oil & Turkish rose absolute</p><div class="product-price"><span class="price">£18.50</span><button class="add-to-cart">Add to Cart</button></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer"><div class="container"><div class="footer-bottom"><p>&copy; 2026 Lush Cosmetics Digital. All rights reserved.</p><p>🌿 100% Cruelty-Free | ♻️ Sustainable Packaging | 🖐️ Handmade with Love</p></div></div></footer>
+    <script src="script.js"></script>
+</body>
+</html>

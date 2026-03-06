@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lush Cosmetics – Fresh, handmade, cruelty-free bath bombs, skincare, and haircare. Shop ethically sourced beauty products made with natural ingredients.">
+    <meta name="keywords" content="Lush Cosmetics, handmade cosmetics, cruelty-free, bath bombs, skincare, natural beauty, ethical beauty, vegan cosmetics">
+    <meta name="author" content="Lush Cosmetics Digital">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Lush Cosmetics – Fresh Handmade Cosmetics">
+    <meta property="og:description" content="Discover ethically sourced, cruelty-free beauty products handmade with love. Bath bombs, skincare, haircare & more.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.lushcosmetics.digital">
+    <meta property="og:image" content="images/lush-og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>Lush Cosmetics – Fresh Handmade Cosmetics | Ethical & Cruelty-Free Beauty</title>
+    <link rel="canonical" href="https://www.lushcosmetics.digital/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Lush Cosmetics",
+        "url": "https://www.lushcosmetics.digital",
+        "logo": "https://www.lushcosmetics.digital/images/logo.png",
+        "description": "Fresh, handmade, cruelty-free cosmetics and beauty products.",
+        "sameAs": [
+            "https://www.facebook.com/lushcosmetics",
+            "https://www.instagram.com/lushcosmetics",
+            "https://www.twitter.com/laboratorylush"
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+        <p>🌿 Free shipping on orders over £45 | 100% Cruelty-Free & Vegan 🌿</p>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <a href="index.html" id="logo-link">
+                    <span class="logo-text">LUSH</span>
+                    <span class="logo-sub">Fresh Handmade Cosmetics</span>
+                </a>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="active" id="nav-home">Home</a></li>
+                <li><a href="products.html" id="nav-products">Products</a></li>
+                <li><a href="blog.html" id="nav-blog">Blog</a></li>
+                <li><a href="about.html" id="nav-about">About</a></li>
+                <li><a href="contact.html" id="nav-contact">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button class="icon-btn" id="search-btn" aria-label="Search">🔍</button>
+                <button class="icon-btn" id="cart-btn" aria-label="Cart">🛒 <span class="cart-count">0</span></button>
+                <button class="hamburger" id="hamburger-btn" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero-section" style="background: linear-gradient(135deg, rgba(13,40,24,0.88), rgba(26,71,42,0.85), rgba(45,106,79,0.82)), url('https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=1600&q=80') center/cover no-repeat;">
+        <div class="hero-particles" id="hero-particles"></div>
+        <div class="hero-content">
+            <span class="hero-badge">New Collection 2026</span>
+            <h1 class="hero-title">Nature's Beauty,<br><span class="gradient-text">Handmade Fresh</span></h1>
+            <p class="hero-description">Ethically sourced, cruelty-free cosmetics crafted with the finest natural ingredients. Every product tells a story of sustainability and care.</p>
+            <div class="hero-cta">
+                <a href="products.html" class="btn btn-primary" id="shop-now-btn">Shop Now</a>
+                <a href="about.html" class="btn btn-outline" id="our-story-btn">Our Story</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="100">0</span><span>%</span>
+                    <span class="stat-label">Cruelty Free</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="250">0</span><span>+</span>
+                    <span class="stat-label">Products</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="49">0</span>
+                    <span class="stat-label">Countries</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-product fp-1"></div>
+            <div class="floating-product fp-2"></div>
+            <div class="floating-product fp-3"></div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Explore</span>
+                <h2>Shop by Category</h2>
+                <p>Discover handmade products for every part of the self-care routine</p>
+            </div>
+            <div class="category-grid">
+                <div class="category-card" id="cat-bath">
+                    <div class="category-icon">🛁</div>
+                    <h3>Bath Bombs</h3>
+                    <p>Fizzy, colourful, fragrant bath experiences</p>
+                    <a href="products.html#bath" class="category-link">Explore →</a>
+                </div>
+                <div class="category-card" id="cat-skincare">
+                    <div class="category-icon">✨</div>
+                    <h3>Skincare</h3>
+                    <p>Fresh, natural face masks & moisturisers</p>
+                    <a href="products.html#skincare" class="category-link">Explore →</a>
+                </div>
+                <div class="category-card" id="cat-haircare">
+                    <div class="category-icon">💆</div>
+                    <h3>Hair Care</h3>
+                    <p>Shampoo bars, conditioners & treatments</p>
+                    <a href="products.html#haircare" class="category-link">Explore →</a>
+                </div>
+                <div class="category-card" id="cat-body">
+                    <div class="category-icon">🧴</div>
+                    <h3>Body Care</h3>
+                    <p>Lotions, scrubs & massage bars</p>
+                    <a href="products.html#body" class="category-link">Explore →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products" id="featured-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Best Sellers</span>
+                <h2>Featured Products</h2>
+                <p>The community's most-loved handmade creations</p>
+            </div>
+            <div class="product-grid">
+                <div class="product-card" id="product-1">
+                    <div class="product-image" style="background: url('https://images.unsplash.com/photo-1607006344380-b6775a0824a7?w=500&q=80') center/cover no-repeat;">
+                        <span class="product-badge">Best Seller</span>
+                        <div class="product-overlay">
+                            <button class="btn-quick" id="quick-view-1">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Bath Bomb</span>
+                        <h3>Sakura Blossom</h3>
+                        <p class="product-desc">Cherry blossom & jasmine fizzing bath bomb</p>
+                        <div class="product-price">
+                            <span class="price">£7.95</span>
+                            <button class="add-to-cart" data-product="sakura" id="add-sakura">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" id="product-2">
+                    <div class="product-image" style="background: url('https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500&q=80') center/cover no-repeat;">
+                        <span class="product-badge">New</span>
+                        <div class="product-overlay">
+                            <button class="btn-quick" id="quick-view-2">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Skincare</span>
+                        <h3>Ocean Salt Scrub</h3>
+                        <p class="product-desc">Sea salt, lime & coconut face and body scrub</p>
+                        <div class="product-price">
+                            <span class="price">£12.50</span>
+                            <button class="add-to-cart" data-product="ocean-salt" id="add-ocean">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" id="product-3">
+                    <div class="product-image" style="background: url('https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?w=500&q=80') center/cover no-repeat;">
+                        <div class="product-overlay">
+                            <button class="btn-quick" id="quick-view-3">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Hair Care</span>
+                        <h3>Honey I Washed My Hair</h3>
+                        <p class="product-desc">Honey & sweet wild orange shampoo bar</p>
+                        <div class="product-price">
+                            <span class="price">£9.50</span>
+                            <button class="add-to-cart" data-product="honey-shampoo" id="add-honey">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" id="product-4">
+                    <div class="product-image" style="background: url('https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=500&q=80') center/cover no-repeat;">
+                        <span class="product-badge">Limited</span>
+                        <div class="product-overlay">
+                            <button class="btn-quick" id="quick-view-4">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Body Care</span>
+                        <h3>Sleepy Body Lotion</h3>
+                        <p class="product-desc">Lavender & tonka relaxing body lotion</p>
+                        <div class="product-price">
+                            <span class="price">£16.95</span>
+                            <button class="add-to-cart" data-product="sleepy" id="add-sleepy">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section" id="values-section">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-tag">Why Lush</span>
+                <h2>The Lush Difference</h2>
+            </div>
+            <div class="values-grid">
+                <div class="value-card" id="value-1">
+                    <div class="value-icon">🐰</div>
+                    <h3>Fighting Animal Testing</h3>
+                    <p>Every single product is 100% cruelty-free. Lush has campaigned against animal testing since its founding and continues to lead the fight for ethical beauty.</p>
+                </div>
+                <div class="value-card" id="value-2">
+                    <div class="value-icon">🌱</div>
+                    <h3>Ethically Sourced</h3>
+                    <p>Ingredients are sourced from sustainable, fair-trade suppliers globally. Full supply chain transparency ensures every purchase supports communities.</p>
+                </div>
+                <div class="value-card" id="value-3">
+                    <div class="value-icon">♻️</div>
+                    <h3>Naked Packaging</h3>
+                    <p>Over 60% of products are sold without packaging. When packaging is used, it is 100% recycled and recyclable, reducing landfill waste significantly.</p>
+                </div>
+                <div class="value-card" id="value-4">
+                    <div class="value-icon">🖐️</div>
+                    <h3>Handmade Fresh</h3>
+                    <p>Products are handmade in small batches to ensure freshness and quality. Each item includes the name of the person who made it on the label.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Preview -->
+    <section class="blog-preview" id="blog-preview-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">From the Blog</span>
+                <h2>Latest Stories</h2>
+                <p>Tips, tutorials, and behind-the-scenes from the Lush world</p>
+            </div>
+            <div class="blog-grid">
+                <article class="blog-card" id="blog-1">
+                    <div class="blog-image" style="background: url('https://images.unsplash.com/photo-1570194065650-d99fb4b38b17?w=600&q=80') center/cover no-repeat;"></div>
+                    <div class="blog-content">
+                        <span class="blog-date">5 March 2026</span>
+                        <h3>5 Ways to Build a Sustainable Bath Routine</h3>
+                        <p>Discover simple swaps that reduce plastic waste without compromising on luxury.</p>
+                        <a href="blog.html" class="blog-link">Read More →</a>
+                    </div>
+                </article>
+                <article class="blog-card" id="blog-2">
+                    <div class="blog-image" style="background: url('https://images.unsplash.com/photo-1599948128020-9a44505b0d1b?w=600&q=80') center/cover no-repeat;"></div>
+                    <div class="blog-content">
+                        <span class="blog-date">28 February 2026</span>
+                        <h3>The Science Behind Bath Bomb Fizz</h3>
+                        <p>An inside look at the natural chemistry that creates the perfect bath experience.</p>
+                        <a href="blog.html" class="blog-link">Read More →</a>
+                    </div>
+                </article>
+                <article class="blog-card" id="blog-3">
+                    <div class="blog-image" style="background: url('https://images.unsplash.com/photo-1556228720-195a672e8a03?w=600&q=80') center/cover no-repeat;"></div>
+                    <div class="blog-content">
+                        <span class="blog-date">20 February 2026</span>
+                        <h3>Meet the Makers: Behind the Scenes at Lush</h3>
+                        <p>Stories from the people who handcraft every product with passion and purpose.</p>
+                        <a href="blog.html" class="blog-link">Read More →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter" id="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Join the Lush Community</h2>
+                    <p>Be the first to know about new product launches, exclusive offers, and sustainability tips. Sign up for the newsletter today.</p>
+                </div>
+                <form class="newsletter-form" id="newsletter-form">
+                    <div class="form-group">
+                        <input type="text" id="newsletter-name" placeholder="Your Name" required aria-label="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="newsletter-email" placeholder="Your Email" required aria-label="Your Email">
+                    </div>
+                    <button type="submit" class="btn btn-primary" id="newsletter-submit">Subscribe 🌿</button>
+                    <p class="form-note">By subscribing, you agree to receive marketing emails. Unsubscribe at any time.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Feed -->
+    <section class="instagram-feed" id="instagram-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">@lushcosmetics</span>
+                <h2>Follow Us on Instagram</h2>
+            </div>
+            <div class="insta-grid">
+                <div class="insta-item" style="background: url('https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=300&q=80') center/cover no-repeat;"></div>
+                <div class="insta-item" style="background: url('https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=300&q=80') center/cover no-repeat;"></div>
+                <div class="insta-item" style="background: url('https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=300&q=80') center/cover no-repeat;"></div>
+                <div class="insta-item" style="background: url('https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?w=300&q=80') center/cover no-repeat;"></div>
+                <div class="insta-item" style="background: url('https://images.unsplash.com/photo-1570194065650-d99fb4b38b17?w=300&q=80') center/cover no-repeat;"></div>
+                <div class="insta-item" style="background: url('https://images.unsplash.com/photo-1599948128020-9a44505b0d1b?w=300&q=80') center/cover no-repeat;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-text">LUSH</span>
+                        <p>Fresh Handmade Cosmetics since 1995. Fighting animal testing, reducing packaging, and sourcing ethically.</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" id="social-fb" aria-label="Facebook">📘</a>
+                        <a href="#" id="social-ig" aria-label="Instagram">📸</a>
+                        <a href="#" id="social-tw" aria-label="Twitter">🐦</a>
+                        <a href="#" id="social-yt" aria-label="YouTube">🎬</a>
+                        <a href="#" id="social-tt" aria-label="TikTok">🎵</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="products.html">Bath Bombs</a></li>
+                        <li><a href="products.html">Skincare</a></li>
+                        <li><a href="products.html">Hair Care</a></li>
+                        <li><a href="products.html">Body Care</a></li>
+                        <li><a href="products.html">Gift Sets</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Our Values</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Delivery Info</a></li>
+                        <li><a href="#">Returns Policy</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Lush Cosmetics Digital. All rights reserved.</p>
+                <p>🌿 100% Cruelty-Free | ♻️ Sustainable Packaging | 🖐️ Handmade with Love</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
